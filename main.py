@@ -12,16 +12,16 @@ import sys
 
 LINE = (
     "Give every badge a streak flame that brightens with each consecutive "
-    "daily check-in and dims when a day is missed, so holders check in "
-    "daily to keep their badge glowing and mint new badges to light fresh "
-    "flames."
+    "daily check-in and dies when a day is missed, so holders return daily "
+    "to keep their badge burning and mint new badges to light fresh flames."
 )
 
 # Idea this line carries: a visible streak flame on each badge turns the
-# daily check-in into something holders can see and lose — the glow is the
-# reason to come back tomorrow, and a fresh badge is the reason to mint
-# another one. It changes the badge and check-in flow, not the badges
-# themselves.
+# daily check-in into something holders can see and lose — the flame
+# dying on a missed day is the loss-aversion hook that brings them back
+# tomorrow, and a fresh badge is the reason to mint another one. Revised
+# pass: "dims" -> "dies" and "glowing" -> "burning" to make the loss
+# sharper and the daily-return loop explicit.
 
 
 def main() -> int:
